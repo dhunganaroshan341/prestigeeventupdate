@@ -1,0 +1,4 @@
+<div class="text-end">
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+    <button type="submit" class="btn btn-success" id="crudSubmitBtn">Save</button>
+</div>

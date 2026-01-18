@@ -1,0 +1,2 @@
+Attached you will find requested report.
+<?php /**PATH /home/roshan/laravel-projects/Peakora/skoteprestigejan18/vendor/yajra/laravel-datatables-export/src/resources/views/export-email.blade.php ENDPATH**/ ?>
